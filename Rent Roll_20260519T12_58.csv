@@ -1,0 +1,12 @@
+"Rent Roll"
+"Property Name:","103 Unity Ct"
+"Property Address:","103 Unity Ct, Byron, GA, US 31008"
+"Property Type:","Single Family"
+"As of:","5/19/2026"
+
+"Unit No.","BD/BA","Tenant Name","Status","Sqft","Rent","Deposit","Lease From","Lease To","Move In","Move Out","Past Due","Late Count"
+"103 Unity Ct","4/2","SurendraT Kumar","Occupied","1144","$1000","$250","01/01/2026","01/01/2027","01/01/2026","-","$0","1"
+
+"Summary Totals"
+"Total Units","Occupied Units","Occupancy","Vacant Units","Total Rent","Total Deposit","Total Past Due","Total Late Count"
+"1","1","100%","0","$1000","$250","","1"
