@@ -1,0 +1,2 @@
+*.bin filter=lfs diff=lfs merge=lfs -text
+/test_large_file_120mb.bin filter=lfs diff=lfs merge=lfs -text
